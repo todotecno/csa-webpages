@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matías Rush Rushlai Rushoot Mulán</title>
+  </head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+  <body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+    <!-- Navigation Menu -->
+    <nav>
+      <div class="logo">Matias Mulán</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#characteristics">Characteristics</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#media">Media</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header>
+      <h1>Matías Rush Rushlai Rushoot Mulán</h1>
+      <h2>Es como un árbol de apodos</h2>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h3>The Legend</h3>
+        <p>A Mulán le gusta estar en la caja. This is a summary about its most important characteristics, legendary background, and daily box-dwelling habits.</p>
+        
+        <div class="featured-img">
+          <img src="https://i.ibb.co/KxHYNXhJ/watermarked-img-17217896953769075695-1.jpg" width="500px" alt="Matías in his favorite habitat">
+        </div>
+      </section>
+
+      <!-- Characteristics List Section -->
+      <section id="characteristics">
+        <h3>Key Characteristics</h3>
+        <ol>
+          <li>He can only eat bread and drink milk</li>
+          <li>He is not capable of getting out of the box</li>
+          <li>He has 2 brothers, Tiagosaurio y Robledo</li>
+          <li>He is a great cheater</li>
+          <li>He was born in China and fought for the empire as a <strong>Warrior</strong></li>
+        </ol>
+      </section>
+
+      <!-- Pictures Gallery Section (More than 5 pictures) -->
+      <section id="gallery">
+        <h3>Photo Gallery</h3>
+        <p>A glimpse into the glorious life of the box warrior:</p>
+        <div class="image-grid">
+          <img src="https://i.ibb.co/5gGFdHJv/watermarked-img-6108624251546415034.jpg" width="200px" alt="Matias 1">
+          <img src="https://i.ibb.co/zTRn7Wjq/watermarked-img-16510565147928393833.jpg" width="200px" alt="Matias 2">
+          <img src="https://i.ibb.co/CsNyQwx2/watermarked-img-1628557639436989441.jpg" width="200px" alt="Matias 3">
+          <img src="https://i.ibb.co/XZy2w3pt/Gemini-Generated-Image-9mef929mef929mef.jpg" width="200px" alt="Matias 4">
+          <img src="https://i.ibb.co/q30NKRF8/images.jpg" width="200px" alt="Matias 5">
+
+        </div>
+      </section>
+
+      <!-- YouTube Video Embed Section -->
+      <section id="media">
+        <h3>Featured Video</h3>
+        <p>Watch footage chronicling legendary feats in the box:</p>
+        <div class="video-container">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" allowfullscreen></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Matías Rush Rushlai Rushoot Mulán Empire. All rights reserved.</p>
+    </footer>

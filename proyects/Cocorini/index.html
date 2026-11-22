@@ -1,0 +1,146 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocorini Lagartini</title>
+</head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+<body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+    <h1>Cocorini Lagartini</h1>
+
+    <!-- MENU -->
+    <ul class="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pictures">Pictures</a></li>
+        <li><a href="#characteristics">Characteristics</a></li>
+        <li><a href="#video">Video</a></li>
+    </ul>
+
+    <!-- DESCRIPTION -->
+    <h2 id="about">What is Cocorini Lagartini?</h2>
+
+    <p>
+        Cocorini Lagartini is a brainrot with the body of a coconut
+        and the head of a lizard.
+    </p>
+
+    <p>
+        He lives on the beach and loves hunting small sea animals.
+        He is a very strange and funny creature!
+    </p>
+
+    <!-- MAIN PICTURE -->
+    <h2 id="pictures">Meet Cocorini!</h2>
+
+    <img src="https://lh3.googleusercontent.com/d/1q8GmT3y2sWw2ygbZdW7LAEwMiZI-sB2j" width="500">
+
+    <!-- BODY -->
+    <h2>His Body</h2>
+
+    <p>
+        Cocorini has a big and round body, just like a coconut.
+        His body is very strong!
+    </p>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVP-wV94Yqn9dC1WLlUS1Vbu3sxCDJZrk7pyo9Asn9MQ&s" width="300">
+
+    <!-- HEAD -->
+    <h2>His Head</h2>
+
+    <p>
+        He has the head of a lizard, with big eyes and a long tongue.
+    </p>
+
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/A_close_up_photo_of_a_lizard.jpg/960px-A_close_up_photo_of_a_lizard.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250701155812" width="300">
+
+    <!-- HABITAT -->
+    <h2>Where Does He Live?</h2>
+
+    <p>
+        Cocorini lives on tropical beaches.
+        He enjoys the sun, the sand and the sea.
+    </p>
+
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tropical-beach.jpg/960px-Tropical-beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20200508145917" width="300">
+
+    <!-- CHARACTERISTICS -->
+    <h2 id="characteristics">Characteristics</h2>
+
+    <p>Some interesting facts about Cocorini:</p>
+
+    <ol>
+        <li>Has a big body.</li>
+        <li>Has a huge tail.</li>
+        <li>Eats crustaceans.</li>
+        <li>Lives on the beach.</li>
+        <li>Enjoys hunting.</li>
+    </ol>
+
+    <!-- FAVORITE FOOD -->
+    <h2>Favorite Foods</h2>
+
+    <p>
+        Cocorini loves eating crustaceans.
+        His favorite food is crabs and shrimps.
+    </p>
+
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Crab_%2A.jpg/960px-Crab_%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20131215100339" width="300">
+
+    <!-- HUNTING -->
+    <h2>His Favorite Activity</h2>
+
+    <p>
+        Cocorini enjoys hunting small animals near the ocean.
+        He is a very good hunter!
+    </p>
+
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Lizard_eating_insect.jpg/960px-Lizard_eating_insect.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240722141112" width="300">
+
+    <!-- YOUTUBE VIDEO -->
+    <h2 id="video">Cocorini's World</h2>
+
+    <p>Watch this documentary</p>
+
+    <iframe width="560" height="315"
+        src="https://youtu.be/LRFlGIKxJRo?si=GUnjv2nxZmz6QWqF"
+        title="YouTube video"
+        allowfullscreen>
+    </iframe>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Created by: Josefina Aguilar and Juan Martin Grosso</p>
+        <p>© 2026 Cocorini Lagartini - All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

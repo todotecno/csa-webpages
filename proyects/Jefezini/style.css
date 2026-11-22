@@ -1,0 +1,306 @@
+/* ESTILOS RADICALES CYBERPUNK - BRAINROT EDITION */
+body {
+    background-color: #05050a;
+    color: #39ff14; /* Verde neón hacker principal */
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-image: 
+        radial-gradient(circle at 50% 50%, #120024 0%, #05050a 80%);
+}
+
+/* EFECTO DE LÍNEA DE ESCANEO LÁSER (ESTILO TV ANTIGUA / MATRIZ) */
+.scanline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(
+        to bottom,
+        rgba(255,255,255,0),
+        rgba(255,255,255,0) 50%,
+        rgba(0, 0, 0, 0.4) 50%,
+        rgba(0, 0, 0, 0.4)
+    );
+    background-size: 100% 4px;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+/* MENÚ DE NAVEGACIÓN TIPO HUD */
+.cyber-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10, 5, 20, 0.95);
+    border-bottom: 3px dashed #ff0055;
+    padding: 1.2rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 25px rgba(255, 0, 85, 0.3);
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ff0055;
+    text-shadow: 0 0 10px #ff0055;
+    letter-spacing: 2px;
+}
+
+.cyber-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.cyber-menu a {
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.cyber-menu a:hover {
+    color: #ff0055;
+    text-shadow: 0 0 10px #ff0055;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+/* SECCIÓN HERO CON GLITCH Y ADVERTENCIA */
+.hero {
+    text-align: center;
+    margin-bottom: 3.5rem;
+    border: 2px solid #00ffff;
+    padding: 2.5rem;
+    background: rgba(0, 255, 255, 0.03);
+    box-shadow: inset 0 0 20px rgba(0, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.warning-banner {
+    background: #ff0055;
+    color: #fff;
+    padding: 8px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 15px #ff0055;
+    animation: pulseWarning 1.5s infinite alternate;
+}
+
+@keyframes pulseWarning {
+    0% { opacity: 0.7; }
+    100% { opacity: 1; box-shadow: 0 0 25px #ff0055; }
+}
+
+/* TÍTULO CON EFECTO GLITCH */
+.glitch-title {
+    font-size: 3.5rem;
+    color: #ff0055;
+    text-shadow: 4px 4px 0px #00ffff, -4px -4px 0px #39ff14;
+    margin-bottom: 1rem;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: #fff;
+    background: #110022;
+    border: 1px dashed #ff0055;
+    padding: 12px;
+    display: inline-block;
+}
+
+.description {
+    color: #a0a0d0;
+    margin-top: 1.5rem;
+    font-size: 1.05rem;
+}
+
+/* TARJETA DE CARACTERÍSTICAS TIPO EXPEDIENTE MILITAR */
+.cyber-card {
+    background: #0c0816;
+    border-left: 6px solid #ff0055;
+    border-right: 1px solid #39ff14;
+    border-top: 1px solid #39ff14;
+    border-bottom: 1px solid #39ff14;
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    box-shadow: 0 0 30px rgba(255, 0, 85, 0.15);
+}
+
+.card-header-tag {
+    position: absolute;
+    top: -12px;
+    left: 20px;
+    background: #ff0055;
+    color: #fff;
+    padding: 2px 10px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+}
+
+.cyber-card h3 {
+    color: #39ff14;
+    margin-top: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cyber-card ol {
+    line-height: 2.2;
+    color: #fff;
+    font-size: 1.05rem;
+}
+
+/* TÍTULOS DE SECCIÓN */
+.section-title {
+    text-align: center;
+    color: #00ffff;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+/* MAIN FEED DESTACADO */
+.main-feed-box {
+    width: 450px;
+    max-width: 100%;
+    margin: 0 auto 35px auto;
+    background: #0f0b1e;
+    border: 3px solid #ff0055;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(255, 0, 85, 0.4);
+    position: relative;
+    transition: 0.3s;
+}
+
+.main-feed-box:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 50px #ff0055;
+}
+
+.img-badge {
+    background: #ff0055;
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 4px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.main-feed-box img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.main-feed-box span {
+    display: block;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #39ff14;
+    background: #05030a;
+    letter-spacing: 1px;
+}
+
+/* GRID DE LAS OTRAS 5 IMÁGENES */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 3.5rem;
+}
+
+.img-box {
+    background: #0f0b1e;
+    border: 2px solid #00ffff;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.img-box:hover {
+    transform: translateY(-5px);
+    border-color: #39ff14;
+    box-shadow: 0 0 20px rgba(57, 255, 20, 0.4);
+}
+
+.img-box img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.img-box span {
+    display: block;
+    padding: 10px;
+    font-size: 0.85rem;
+    color: #00ffff;
+}
+
+/* SECCIÓN DE VIDEO */
+.video-section {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    border-radius: 6px;
+    border: 3px solid #39ff14;
+    box-shadow: 0 0 30px rgba(57, 255, 20, 0.3);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* FOOTER */
+.cyber-footer {
+    background: #020205;
+    border-top: 3px dashed #00ffff;
+    text-align: center;
+    padding: 2.5rem;
+    color: #8080a0;
+    font-size: 0.9rem;
+}
+
+.footer-note {
+    color: #ff0055;
+    margin-top: 10px;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 0, 85, 0.5);
+    letter-spacing: 1px;
+}

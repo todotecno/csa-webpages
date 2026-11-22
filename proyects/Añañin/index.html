@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101710">
+    <meta name="description" content="AÑAÑIN — An extraordinary cactus. An extraordinary legend.">
+
+    <title>AÑAÑIN® — The Art of Being Different</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+<body id="top">
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+    <div class="ambient-light"></div>
+    <div class="noise"></div>
+
+    <nav class="navbar">
+        <a href="#top" class="logo">AÑAÑIN<span>®</span></a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#identity">Identity</a>
+            <a href="#legacy">Legacy</a>
+        </div>
+
+        <a href="#about" class="nav-button">
+            Discover more <span>↗</span>
+        </a>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    AN EXTRAORDINARY EXISTENCE
+                </div>
+
+                <h1>
+                    NOT JUST<br>
+                    A <span>CACTUS.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Beyond the ordinary. Beyond expectations.
+                    A mysterious presence with a personality
+                    that cannot be replicated.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#about" class="primary-button">
+                        Discover AÑAÑIN <span>↗</span>
+                    </a>
+
+                    <span class="edition">
+                        THE ORIGINAL CHARACTER · EST. 2026
+                    </span>
+                </div>
+
+                <div class="hero-bottom-note">
+                    <span>AN ICON IN THE MAKING</span>
+                    <span>01 — 03</span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="image-glow"></div>
+
+                <div class="image-frame">
+                    <img
+                        src="https://http2.mlstatic.com/D_NQ_NP_704658-MLA90178020074_082025-O.webp"
+                        alt="AÑAÑIN character portrait"
+                    >
+                </div>
+
+                <div class="floating-card">
+                    <span class="card-label">CHARACTER STATUS</span>
+                    <strong>LEGENDARY</strong>
+                    <span class="online-dot"></span>
+                </div>
+
+                <div class="image-caption">
+                    FIG. 001 — THE ONE AND ONLY
+                </div>
+
+                <div class="vertical-text">
+                    AÑAÑIN® — ORIGINAL CREATION
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about section" id="about">
+
+            <div class="section-heading">
+                <span class="overline">01 / THE INTRODUCTION</span>
+                <h2>An identity<br>like no other.</h2>
+            </div>
+
+            <div class="about-content">
+
+                <p class="large-text">
+                    He is a cactus with powers.
+                    He appears in toilets.
+                    <span>And he follows absolutely no rules.</span>
+                </p>
+
+                <div class="about-divider"></div>
+
+                <p class="muted-text">
+                    Meet AÑAÑIN. A mysterious character from India
+                    whose extraordinary personality, strange abilities,
+                    and unexpected lifestyle make him unforgettable.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- IDENTITY -->
+
+        <section class="identity section" id="identity">
+
+            <div class="identity-header">
+
+                <div>
+                    <span class="overline">02 / CHARACTER PROFILE</span>
+                    <h2>The DNA of a legend.</h2>
+                </div>
+
+                <span class="profile-number">PROFILE Nº 001</span>
+
+            </div>
+
+            <div class="cards">
+
+                <article class="info-card">
+                    <span class="card-number">01</span>
+
+                    <div class="card-icon">🌍</div>
+
+                    <span class="card-category">ORIGIN</span>
+
+                    <h3>India</h3>
+
+                    <p>
+                        Born from an extraordinary world.
+                        His origins are an essential part
+                        of his identity.
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+                </article>
+
+
+                <article class="info-card featured">
+                    <span class="card-number">02</span>
+
+                    <div class="card-icon">🌮</div>
+
+                    <span class="card-category">CULINARY PASSION</span>
+
+                    <h3>Arepas</h3>
+
+                    <p>
+                        A sophisticated taste for one of life's
+                        greatest pleasures: arepas.
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+                </article>
+
+
+                <article class="info-card">
+                    <span class="card-number">03</span>
+
+                    <div class="card-icon">🕺</div>
+
+                    <span class="card-category">LIFESTYLE</span>
+
+                    <h3>Dancing</h3>
+
+                    <p>
+                        Rhythm is not just a hobby.
+                        It is a fundamental part
+                        of his existence.
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEGACY -->
+
+        <section class="legacy section" id="legacy">
+
+            <div class="legacy-decoration">A</div>
+
+            <span class="overline">03 / THE PHILOSOPHY</span>
+
+            <h2>
+                ORDINARY IS<br>
+                <span>NOT AN OPTION.</span>
+            </h2>
+
+            <p>
+                Different by nature. Legendary by existence.
+                This is AÑAÑIN.
+            </p>
+
+            <a href="#top" class="primary-button">
+                Back to the beginning <span>↑</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#top" class="logo">AÑAÑIN<span>®</span></a>
+
+        <p>AN ORIGINAL CHARACTER. AN UNUSUAL LEGEND.</p>
+
+        <span class="copyright">
+            © 2026 AÑAÑIN. ALL RIGHTS RESERVED.
+        </span>
+
+    </footer>
+
+    <script>
+        const cards = document.querySelectorAll('.info-card');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        cards.forEach(card => observer.observe(card));
+    </script>
+
+</body>
+</html>

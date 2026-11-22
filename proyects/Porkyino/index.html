@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emchulcino Porkyino // Ultimate Edition</title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+<body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+    <!-- BACKGROUND GLOW EFFECTS -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+
+    <!-- FLOATING PILL NAVBAR -->
+    <header class="navbar-wrapper">
+        <nav class="pill-nav">
+            <div class="nav-logo">🍌 <span>Porkyino</span></div>
+            <div class="nav-links">
+                <a href="#hero">Overview</a>
+                <a href="#traits">Traits</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#media">Stream</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN BENTO CONTAINER -->
+    <main class="bento-container">
+
+
+        <!-- HERO CARD (SPAN 2 COLUMNS) -->
+        <section id="hero" class="bento-card hero-card">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="dot"></span> Status: Sleeping on Couch
+                </div>
+                <h1>Emchulcino Porkyino</h1>
+                <p class="hero-desc">
+                    He’s a fat pig inside a banana’s body; he’s so lazy that he never takes off his pajama slippers. 
+                    He absolutely refuses to work, and he just sits around smoking big cigars, all while still 
+                    wearing the hair rollers he put in 67 years ago.
+                </p>
+            </div>
+            <div class="hero-image-box">
+                <img src="https://lh3.googleusercontent.com/d/1h2rX4_YG3d2hQLFMy83BpAMRh_pmh2AY" alt="Emchulcino Porkyino">
+            </div>
+        </section>
+
+
+        <!-- TRAITS / LIST CARD -->
+        <section id="traits" class="bento-card traits-card">
+            <h2>⭐ Core Protocols</h2>
+            <ul class="modern-bento-list">
+                <li>
+                    <strong>0.2s Sleep:</strong> Legendary speedrunning ability to fall asleep instantly.
+                </li>
+                <li>
+                    <strong>Couch Diet:</strong> Fried bananas, cold pizza, and delivery apps only.
+                </li>
+                <li>
+                    <strong>Anti-Work:</strong> Firmly believes employment is a constitutional violation.
+                </li>
+                <li>
+                    <strong>Signature Look:</strong> Hair rollers installed since 1959.
+                </li>
+            </ul>
+        </section>
+
+
+        <!-- VIDEO STREAM CARD -->
+        <section id="media" class="bento-card video-card">
+            <h2>🎬 Live Couch Feed</h2>
+            <p class="card-subtitle">Broadcasting 24/7 of absolute zero productivity.</p>
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ" title="YouTube video player" allowfullscreen></iframe>
+            </div>
+        </section>
+
+
+        <!-- GALLERY CARD (MORE THAN 5 PICTURES IN A MODERN GRID) -->
+        <section id="gallery" class="bento-card gallery-card-box">
+            <div class="gallery-header">
+                <h2>📸 The Archive</h2>
+                <span>6 captured moments</span>
+            </div>
+            <div class="bento-image-grid">
+                <div class="grid-img"><img src="https://lh3.googleusercontent.com/d/1h2rX4_YG3d2hQLFMy83BpAMRh_pmh2AY" alt="Porkyino 1"></div>
+                <div class="grid-img"><img src="https://i.scdn.co/image/ab6761610000e5eb8df9565fe18e75169846e4d6" alt="Jhon Pork"></div>
+                <div class="grid-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzffpQDaz-eEJzjcR8tgUfBAPNRsaEWbUI6D21Ak15rt2ez9UPYpEoGV64&s=10" alt="Hello kitty and friends"></div>
+                <div class="grid-img"><img src="https://tr.rbxcdn.com/180DAY-04b209612828b0a54b756980de8638c5/500/280/Image/Jpeg/noFilter" alt="Roblox"></div>
+                <div class="grid-img"><img src="https://i.imgur.com/mO3cxsb.png" alt="Boyfriend"></div>
+                <div class="grid-img"><img src="https://i.ytimg.com/vi/8U-UDEMRw70/maxresdefault.jpg" alt="Minecraft"></div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <!-- ULTRA-MODERN FOOTER -->
+    <footer class="modern-footer">
+        <p>🍌 Emchulcino Porkyino 🐷 &bull; Built with maximum laziness & CSS Grid.</p>
+        <p class="sub-footer">© 2026 All rights reserved. Too tired to argue.</p>
+    </footer>
+
+
+</body>
+</html>

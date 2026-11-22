@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John Pork Universe - Clarini Edition</title>
+
+<link rel="stylesheet" href="./style.css">
+
+</head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+<body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        🐷 JOHN PORK UNIVERSE 🐷
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#facts">Facts</a>
+        <a href="#video">Video</a>
+    </nav>
+
+    <div class="phone">📞</div>
+
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <h1>CLARINI BOMBASTINI</h1>
+
+    <h3>
+       THE PERUVIAN BRAINROT QUEEN
+             <img src="https://i.ibb.co/84sRh5X3/La-gru-ona-del-ceviche-andino-1.png" alt="La-gru-ona-del-ceviche-andino-1" border="0" 
+    </h3>
+
+    <!-- ORIGINAL CLARINI PHOTO -->
+
+    
+
+                                                              
+    <p>
+        Clarini Bombastini is a Peruvian brainrot girl who dances,
+        runs around the Andes, and throws ceviche at everyone.
+        She is short, wears traditional Andean outfits and don't
+        think she is mad just because of her face.
+        She is very funny and has a unique personality!
+    </p>
+
+    <button onclick="callClarini()">
+        📞 CALL CLARINI
+    </button>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <h2>📸 CLARINI'S GALLERY</h2>
+
+    <p>
+        WELCOME TO THE PERUVIAN BRAINROT DIMENSION!
+    </p>
+
+    <div class="pictures">
+
+        <!-- CLARINI -->
+
+        <div class="picture">
+
+            
+                alt="Original Clarini Bombastini"
+            >
+
+            <p>🌸 CLARINI BOMBASTINI</p>
+
+        </div>
+
+
+        <!-- LLAMA -->
+
+        <div class="picture">
+
+            <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/A_Quechua_girl_and_her_Llama.jpg/250px-A_Quechua_girl_and_her_Llama.jpg"
+                alt="Andean llama"
+            >
+
+                alt="Andean llama"
+            >
+            <p>🦙 THE ANDEAN LLAMA</p>
+
+        </div>
+
+
+        <!-- PERU -->
+
+        <div class="picture">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_atnN2fs8pOKFTBclDtPx7ro-s7odSAXr9rWFrE50xA&s=10"
+                alt="Peru landscape"
+            >
+
+            <p>🇵🇪 THE LAND OF PERU</p>
+
+        </div>
+
+
+        <!-- CEVICHE -->
+
+        <div class="picture">
+
+            <img
+                src="https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=600"
+                alt="Peruvian ceviche"
+            >
+
+            <p>🐟 PERUVIAN CEVICHE</p>
+
+        </div>
+
+
+        <!-- ANDES MOUNTAINS -->
+
+        <div class="picture">
+
+            <img
+                src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=600"
+                alt="Andes mountains"
+            >
+
+            <p>🏔️ THE ANDES MOUNTAINS</p>
+
+        </div>
+
+
+        <!-- PERUVIAN SWEATER -->
+
+        <div class="picture">
+
+            <img
+                src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600"
+                alt="Colorful knitted sweater"
+            >
+
+            <p>🧥 PERUVIAN SWEATER</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="description" id="about">
+
+    <h2>WHO IS CLARINI?</h2>
+
+    <p>
+        Clarini Bombastini is an iconic brainrot character
+        inspired by Peruvian culture and the Andes mountains.
+
+        Her funny expressions, energetic dancing and chaotic
+        personality make her unforgettable.
+
+        She represents the perfect combination of humor,
+        adventure and Peruvian traditions.
+    </p>
+
+</section>
+
+
+<!-- FUN FACTS -->
+
+<section class="facts" id="facts">
+
+    <h2>
+        ⭐ 5 FUN FACTS ABOUT CLARINI ⭐
+    </h2>
+
+    <ul>
+
+        <li>🇵🇪 She is from Peru.</li>
+
+        <li>💃 She loves dancing.</li>
+
+        <li>🏔️ She runs around the Andes.</li>
+
+        <li>🐟 She loves throwing ceviche.</li>
+
+        <li>🌸 She has a very funny personality.</li>
+
+    </ul>
+
+</section>
+
+
+<!-- VIDEO SECTION -->
+
+<section class="video" id="video">
+
+    <h2>🎬 CLARINI VIDEO ZONE</h2>
+
+    <p>
+        Enjoy the Peruvian brainrot experience!
+    </p>
+
+    <iframe
+        src="https://youtu.be/Lc2s4OTfkZ0?si=hX1hI_Ha8s4NpSE0"
+        title="Peruvian Brainrot Video"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+    <p>
+        🇵🇪 WELCOME TO PERU! 🇵🇪
+    </p>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>
+        🐷 JOHN PORK UNIVERSE 🐷
+    </h2>
+
+    <p>
+        Featuring Clarini Bombastini!
+    </p>
+
+    <p>
+        Welcome to the Peruvian Brainrot Dimension.
+    </p>
+
+    <p>
+        Made with 💗 and lots of ceviche!
+    </p>
+
+    <p>
+        © 2026 John Pork Universe
+    </p>
+
+    <a href="#home">
+        ⬆ Back to top
+    </a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="./script.js"></script>
+
+</body>
+
+</html>

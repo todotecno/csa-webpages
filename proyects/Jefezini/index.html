@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>JEFEZINI DICTADORINI - Supreme Brainrot HQ</title>
+</head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+<body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+
+    <!-- EFECTO DE LÍNEA LÁSER ESCANEANDO DE FONDO -->
+    <div class="scanline"></div>
+
+    <!-- MENÚ DE NAVEGACIÓN TIPO HUD MILITAR -->
+    <header>
+        <nav class="cyber-menu">
+            <div class="logo">⚡ [JEFEZINI_OS v9.9]</div>
+            <ul>
+                <li><a href="#about">[01. BASE]</a></li>
+                <li><a href="#characteristics">[02. LAWS]</a></li>
+                <li><a href="#gallery">[03. ARCHIVES]</a></li>
+                <li><a href="#stream">[04. STREAM]</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL CON ESTILO GLITCH -->
+    <main class="container">
+        <section id="about" class="hero">
+            <div class="warning-banner">⚠️ SYSTEM ALERT: SUPREME DICTATOR ONLINE ⚠️</div>
+            <h1 class="glitch-title" data-text="JEFEZINI DICTADORINI">JEFEZINI DICTADORINI</h1>
+            <p class="subtitle">He is the boss and leader of all the other brainrots, everyone does what he wants.</p>
+            <p class="description">Bienvenido al núcleo del caos absoluto. Aquí las órdenes del jefe son leyes de obligado cumplimiento bajo pena de destierro al vacío digital.</p>
+        </section>
+
+        <!-- LISTA DE CARACTERÍSTICAS TIPO EXPEDIENTE -->
+        <section id="characteristics" class="cyber-card">
+            <div class="card-header-tag">CLASSIFIED FILE // DIRECTIVES</div>
+            <h3>Characteristics</h3>
+            <ol>
+                <li>Gets angry easily and always wants to be in charge.</li>
+                <li>Has an intimidating look and a devil laugh.</li>
+                <li>Always wants to give orders and control everyone.</li>
+            </ol>
+        </section>
+
+        <!-- GALERÍA DE IMÁGENES CON MAIN FEED DINÁMICO -->
+        <section id="gallery" class="gallery-section">
+            <h3 class="section-title">⚡ DICTATOR'S VISUAL ARCHIVE ⚡</h3>
+            
+            <!-- MAIN FEED -->
+            <div class="main-feed-box">
+                <div class="img-badge">MAIN FEED // OVERLORD</div>
+                <img src="https://lh3.googleusercontent.com/d/15nuWXXosipGa_xNRB2_rjwr7e_jiqeiR" alt="Jefezini Main Feed">
+                <span>JEFEZINI SUPREME COMMAND</span>
+            </div>
+
+            <!-- OTRAS 5 IMÁGENES -->
+            <div class="image-grid">
+                <div class="img-box">
+                    <img src="https://picsum.photos/seed/cyber1/450/300" alt="Cyber City 1">
+                    <span>Command Center</span>
+                </div>
+                <div class="img-box">
+                    <img src="https://picsum.photos/seed/cyber2/450/300" alt="Cyber City 2">
+                    <span>Devil Laugh Protocol</span>
+                </div>
+                <div class="img-box">
+                    <img src="https://picsum.photos/seed/cyber3/450/300" alt="Cyber City 3">
+                    <span>Brainrot Network</span>
+                </div>
+                <div class="img-box">
+                    <img src="https://picsum.photos/seed/cyber4/450/300" alt="Cyber City 4">
+                    <span>Power Grid</span>
+                </div>
+                <div class="img-box">
+                    <img src="https://picsum.photos/seed/cyber5/450/300" alt="Cyber City 5">
+                    <span>Final Control</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- YOUTUBE VIDEO EMBED -->
+        <section id="stream" class="video-section">
+            <h3 class="section-title">⚡ DEVIL LAUGH BROADCAST ⚡</h3>
+            <div class="video-container">
+                <iframe width="560" height="315" src="<iframe width="560" height="315" src="https://youtu.be/cKm7RHPHyQQ?si=U7NW5xtk1hgKCInj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>" 
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="cyber-footer">
+        <p>&copy; 2026 JEFEZINI DICTADORINI EMPIRE. All rights reserved across the Metaverse.</p>
+        <p class="footer-note">🔥 Bow down to the ultimate brainrot dictator. disobedience is futile. 🔥</p>
+    </footer>
+
+</body>
+</html>

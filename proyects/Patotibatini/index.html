@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patotibatini // System UI</title>
+  </head>
+
+  <style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+  </style>
+
+  <body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+    <!-- 1. Upgraded Navigation Menu -->
+    <nav>
+      <ul>
+        <li><a href="#home">// HOME</a></li>
+        <li><a href="#characteristics">// SPECS</a></li>
+        <li><a href="#gallery">// GALLERY</a></li>
+        <li><a href="#video">// VIDEO</a></li>
+        <li><a href="#contact">// CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <h1 id="home">
+      Patotibatini
+    </h1>
+    
+    <h3>
+      In order to protect itself he invokes baby Patotibatini.
+    </h3>
+    
+    <img src="https://lh3.googleusercontent.com/d/1tLWp41koQALCEXHwsKwQVmo-wZDNklXd" width="400px" alt="Patotibatini">
+
+    <h3 id="characteristics">
+      <strong>Characteristics:</strong>
+      <ol>
+        <li>When it has no more patience it gets bigger</li>
+        <li>It is herbivorous</li>
+        <li>It likes to migrate</li>
+        <li>It can climb trees with their claws</li>
+      </ol>
+    </h3>
+
+    <!-- 2. Additional List -->
+    <h3>
+      <strong>Fun Facts:</strong>
+      <ul>
+        <li>Loves sleeping under large ferns</li>
+        <li>Can make a soft whistling sound when happy</li>
+        <li>Prefers cooler climates during migration</li>
+        <li>His favourite food is an avocado with a shape of a pineapple <br>
+          <img src="https://lh3.googleusercontent.com/d/13ZQMFjysKIQHeTUFjLGiGZkLqKwj1CzZ" width="250px" alt="Pineapple Avocado">
+        <li>His favourite toy is the Battoduck</li>
+        <img src="https://lh3.googleusercontent.com/d/1wQmisjR32ll6DXQ31cURzl_UL-N_kXf6" width="350px"
+      </ul>
+    </h3>
+
+    <!-- 3. New Photo Gallery Section -->
+    <div id="gallery" class="gallery-container">
+      <h3>Patotibatini Archives (Gallery)</h3>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://lh3.googleusercontent.com/d/12CNEbgeN-dRbXnHGHhp4kmExiRYGFPHa" width="350px">
+        </div>
+        <div class="gallery-item">
+          <img src="https://lh3.googleusercontent.com/d/1E7QpM6_YEH8qTw-DFgjwbowdsVNCmOxl" width="350px">
+        </div>
+        <div class="gallery-item">
+          <img src="https://lh3.googleusercontent.com/d/1w0ifuT6aKPvUrG-f4KZXhHLoJki9BwG0" width="350px">
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. YouTube Video Embed -->
+    <div id="video">
+      <h3>Watch Patotibatini in Action:</h3>
+      <iframe width="560" height="315" src="https://youtu.be/DF9fOXTnbBY?si=UxrLZBWyigNBgh0M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <!-- 5. Footer with Contact Section -->
+    <footer id="contact">
+      <h3>Contact & Transmission</h3>
+      <p><strong>Cereated by:</strong> Santino Amuro and Victoria Aguilar</p>
+      <p>&copy; 2026 Patotibatini Sanctuary. All rights reserved. // SECURE LINK</p>
+    </footer>
+  </body>
+</html>

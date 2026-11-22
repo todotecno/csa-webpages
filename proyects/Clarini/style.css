@@ -1,0 +1,275 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Fredoka:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    min-height: 100vh;
+    text-align: center;
+    font-family: 'Fredoka', sans-serif;
+    color: white;
+
+    background:
+    radial-gradient(circle at center, #65103d, transparent 55%),
+    linear-gradient(135deg, #10000c, #36051f, #08000b);
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 20px;
+    background: #260017;
+    border: 3px solid #ff69b4;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #ff1493;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    color: #ff9acb;
+    font-size: 22px;
+    text-shadow: 0 0 15px #ff1493;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff69b4;
+    text-shadow: 0 0 10px #ff1493;
+}
+
+/* HERO */
+
+.hero {
+    margin-top: 35px;
+    padding: 40px 20px;
+
+    background: linear-gradient(135deg, #51002e, #a50058);
+    border: 3px solid #ff69b4;
+    border-radius: 25px;
+    box-shadow: 0 0 30px #ff1493;
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 40px;
+    color: #ffb6da;
+    text-shadow: 0 0 20px #ff1493;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+
+button {
+    padding: 15px 25px;
+    margin-top: 20px;
+
+    background: #ff1493;
+    border: 2px solid white;
+    border-radius: 15px;
+    color: white;
+
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+
+    box-shadow: 0 0 15px #ff1493;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #ff69b4;
+}
+
+/* GALLERY */
+
+.gallery {
+    margin-top: 45px;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #ff9acb;
+    text-shadow: 0 0 15px #ff1493;
+}
+
+.pictures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.picture {
+    background: #260017;
+    padding: 12px;
+    border: 2px solid #ff69b4;
+    border-radius: 18px;
+
+    box-shadow: 0 0 15px #ff1493;
+    transition: 0.3s;
+}
+
+.picture:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px #ff69b4;
+}
+
+.picture img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.picture p {
+    color: #ffb6da;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+
+.description {
+    margin-top: 40px;
+    padding: 30px;
+
+    background: linear-gradient(120deg, #310020, #650044);
+    border-left: 6px solid #ff69b4;
+    border-radius: 20px;
+    line-height: 1.8;
+}
+
+/* FACTS LIST */
+
+.facts {
+    margin: 40px auto;
+    padding: 25px;
+    max-width: 700px;
+
+    background: #240019;
+    border: 2px dashed #ff69b4;
+    border-radius: 20px;
+}
+
+.facts ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    font-size: 18px;
+}
+
+/* VIDEO */
+
+.video {
+    margin: 40px auto;
+    padding: 25px;
+
+    background: #310020;
+    border: 3px solid #ff69b4;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #ff1493;
+}
+
+.video iframe {
+    width: 100%;
+    max-width: 700px;
+    height: 390px;
+    border-radius: 15px;
+    border: none;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 50px;
+    padding: 30px;
+
+    background: #16000e;
+    border: 2px solid #ff69b4;
+    border-radius: 20px;
+
+    color: #ffb6da;
+    box-shadow: 0 0 20px #ff1493;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* ANIMATIONS */
+
+.hero,
+.picture,
+.facts,
+.video {
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .video iframe {
+        height: 220px;
+    }
+}

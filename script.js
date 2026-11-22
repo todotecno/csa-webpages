@@ -2,16 +2,26 @@
    Para la miniatura poné la ruta de la imagen en el último campo, por ejemplo "img/arte.jpg". */
 const P=[
 ["Newspaper","ENERGY INTELLIGENCE NETWORK","A newspaper that talks about the oil industry in Argentina.","Mariano Villares, Juan Ignacio Cernadas, Felipe Varela","./proyects/EIN/index.html","thumbnails/EIN.png"],
-["Cooking","Flavours of Buenos Aires","A website that goes through the best restaurants in Buenos Aires.","Juan Martín Lozano, Alejo Tamborini","./proyects/FlavoursBSAS/index.html","thumbnails/FlavoursBSAS.png"],
 ["Cooking","Polka Desserts","The best recipies for polka desserts.","Julia Cafaro, Antonia Perez, Guillermina Ruffa","./proyects/polka/index.html","thumbnails/polka.png"],
+["Satire","Cactelius Murfini","Cactelius Murfini is a magical creature with the body of a jaguar, huge angel wings and a beautiful mermaid tail.","Catalina Malbrán","./proyects/Cactelius/index.html","thumbnails/Cactelius.png"],
+["Satire","Rushlai Mulán","Rushlai Mulán is a brainrot with the body of a rabbit and the head of a chicken.","Franco Martino, Guadalupe Ganum","./proyects/Rushlai/index.html","thumbnails/Rushlai.png"],
 ["Cooking","Mimi Cooks","Original family recipies.","Emilia Petracchi, Milagros Apeceche, Sofia Di Virgilio","./proyects/Mimi/index.html","thumbnails/Mimi.png"],
 ["Rugby","Rugby History","The whole history of los Pumas.","Juan Patricio Gilligan, Francisco Ocampo","./proyects/RHistory/index.html","thumbnails/RHistory.png"],
 ["Cooking","Recipe Book","A recipie book.","Alma Di Giacinti, Victoria Nerome, Josefina Parodi","./proyects/Recipe/index.html","thumbnails/Recipe.png"],
+["Satire","Yakuzone","Half dog, half bacon, 100% chaos!","Victoria Lagomarsino, Liam Leroy","./proyects/Yakuzone/index.html","thumbnails/Yakuzone.png"],
+["Satire","Gonzalezini Catanini","Fisuriish crocodile coming out of La Matanza's suburbia.","Faustina O'Rourke, Manuel Ziegler","./proyects/Gonzalezini/index.html","thumbnails/Gonzalezini.png"],
 ["Football","The evolution of football jerseys","It goes over the history of argentinian football jerseys.","Francisco Oliva, Salvador Lorenzi, Lucio Lopez","./proyects/FJHistory/index.html","thumbnails/FJHistory.png"],
-["Clothing","Create the best outfits","Different ideas and tips for outfit combination.","Mora Perez Simoes, Pia Amui","./proyects/Outfits/index.html","thumbnails/Outfits.png"],
 ["Clothing","Inspo4you","Different clothing inspiration for your outfits.","Ungo Juana, Flores Delfina","./proyects/I4Y/index.html","thumbnails/I4Y.png"],
 ["Newspaper","Dazed and Confused","A newspaper about music, fashion and art.","Jacinta Gros, Josefina Kroll","./proyects/DaC/index.html","thumbnails/DaC.png"],
-["Football","Prevención del dengue","Cómo se transmite y qué podemos hacer en casa y en el barrio.","Nombre Apellido, Nombre Apellido","#",""]
+["Satire","Jefezini Dictadorini","He is the boss and leader of all the other brainrots, everyone does what he wants.","Juan Luders, Luciana Sabach","./proyects/Jefezini/index.html","thumbnails/Jefezini.png"],
+["Satire","Cocorini Lagartini","Cocorini Lagartini is a brainrot with the body of a coconut and the head of a lizard.","Juan Martin Grosso, Josefina Aguilar","./proyects/Cocorini/index.html","thumbnails/Cocorini.png"],
+["Clothing","Create the best outfits","Different ideas and tips for outfit combination.","Mora Perez Simoes, Pia Amui","./proyects/Outfits/index.html","thumbnails/Outfits.png"],
+["Satire","Patotibatini","In order to protect itself he invokes baby Patotibatini.","Santino Amuro, Victoria Aguilar","./proyects/Patotibatini/index.html","thumbnails/Patotibatini.png"],
+["Satire","Añañin","A mysterious presence with a personality that cannot be replicated.","Olivia Pellegrini, Benicio Galante","./proyects/Añañin/index.html","thumbnails/Añañin.png"],
+["Satire","Agarrini el Curriculini","The laziest boss in the world.","Ines Parodi, Emilio Sanchez","./proyects/Agarrini/index.html","thumbnails/Agarrini.png"],
+["Satire","Clarini Bombastini","The peruvian brainrot queen.","Patricio Pavon, Clara Giuffo","./proyects/Clarini/index.html","thumbnails/Clarini.png"],
+["Cooking","Flavours of Buenos Aires","A website that goes through the best restaurants in Buenos Aires.","Juan Martín Lozano, Alejo Tamborini","./proyects/FlavoursBSAS/index.html","thumbnails/FlavoursBSAS.png"],
+["Satire","Porkyino","He’s a fat pig inside a banana’s body; he’s so lazy that he never takes off his pajama slippers. ","Julieta Rubio, Vicente Raffaneli","./proyects/Porkyino/index.html","thumbnails/Porkyino.png"]
 ];
 const grid=document.getElementById('grid'),fil=document.getElementById('filters'),cnt=document.getElementById('count');
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -23,7 +33,7 @@ fil.innerHTML=areas.map((a,i)=>`<button type="button" data-f="${a}" aria-pressed
 fil.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  fil.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
  let n=0;grid.querySelectorAll('li').forEach(li=>{const ok=b.dataset.f==='Todas'||li.dataset.a===b.dataset.f;li.hidden=!ok;if(ok){n++;li.classList.add('in')}});
- cnt.textContent=n+(n===1?' página':' páginas')+(b.dataset.f==='Todas'?'':' de '+b.dataset.f)});
+ cnt.textContent=n+(n===1?' webpage':' webpages')+(b.dataset.f==='Todas'?'':' de '+b.dataset.f)});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 

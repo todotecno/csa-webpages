@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cactelius Murfini</title>
+</head>
+
+<style>
+  .back-home{
+    position:fixed; left:clamp(16px,3vw,32px); bottom:clamp(16px,3vw,32px); z-index:1000;
+    display:flex; align-items:center; gap:10px; height:48px; padding:0 20px 0 16px;
+    background:var(--text,#D6FF1F); color:var(--ink,#0B2418); text-decoration:none;
+    font-family:var(--font-display,'Bebas Neue',Impact,sans-serif); font-size:1.35rem; letter-spacing:.02em;
+    transition:translate .3s cubic-bezier(.16,1,.3,1), scale .2s;
+  }
+  .back-home svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:translate .3s cubic-bezier(.16,1,.3,1);}
+  .back-home:hover{translate:0 -4px;}
+  .back-home:hover svg{translate:-4px 0;}
+  .back-home:active{scale:.96;}
+  .back-home:focus-visible{outline:3px solid var(--amber,#f0a93a); outline-offset:3px;}
+  @media (max-width:600px){ .back-home span{display:none;} .back-home{width:48px; padding:0; justify-content:center;} }
+  @media (prefers-reduced-motion:reduce){ .back-home,.back-home svg{transition:none;} }
+</style>
+
+<body>
+
+    <a class="back-home" href="../../index.html" aria-label="Go to homepage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <span>Home</span>
+    </a>
+
+    <!-- MENU -->
+    <nav class="menu">
+        <h2 class="logo">✧ Cactelius ✧</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#characteristics">Characteristics</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#video">Video</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <header id="home">
+
+        <p class="subtitle">THE MAGICAL CREATURE</p>
+
+        <h1>CACTELIUS MURFINI</h1>
+
+        <p class="welcome">
+            Welcome to the magical world of Cactelius Murfini!
+        </p>
+
+        <div class="decoration">✦ ✧ ✦</div>
+
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2>About Cactelius Murfini</h2>
+
+        <p class="description">
+            Cactelius Murfini is a magical creature with the body of a
+            jaguar, huge angel wings and a beautiful mermaid tail.
+            It has a golden halo above its head and can fly through the
+            sky and swim deep into the ocean.
+
+            Underwater, it has the power to create beautiful coral reefs.
+            It sleeps peacefully on soft clouds and, surprisingly,
+            it can vomit delicious donuts!
+
+            It is a powerful and funny creature that brings magic
+            wherever it goes.
+        </p>
+
+        <img
+            src="https://lh3.googleusercontent.com/d/1bmrRL-KQAN1284ws8TT37Wxpb1oqb7L4"
+            width="500px"
+            alt="Cactelius Murfini"
+            class="main-image"
+        >
+
+    </section>
+
+    <!-- CHARACTERISTICS -->
+    <section id="characteristics">
+
+        <h2>✧ Magical Characteristics ✧</h2>
+
+        <ol class="powers">
+
+            <li>🪽 Can fly and swim.</li>
+
+            <li>🪸 Creates beautiful corals underwater.</li>
+
+            <li>☁️ Sleeps peacefully in the clouds.</li>
+
+            <li>🍩 Vomits delicious donuts.</li>
+
+            <li>⚡ Has radioactive lasers in her eyes to protect her from danger.</li>
+
+        </ol>
+
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+
+        
+<section>
+    <h2>✧ Magical Gallery ✧</h2>
+
+    <p>
+        Discover the extraordinary world of Cactelius Murfini.
+    </p>
+
+    <div class="gallery">
+
+        <div class="gallery-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlBNfQVBD4yHZS7ryoOHjGG4ZZoVSYcKhI6fmdUsSZ3utxXQVL4dZVRFc&s=10">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ25lIMEtW_nPMLElSu2oaxpYdlomBM7AyXlPeqEW96_xuW87oaqkSyViLB&s=10">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfZEH6HJqT01BOVAvl3GGFSNHovIhwPtex4OZatg-HepYliDION-3yR_PW&s=10">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxjPtYrfmhZrNSe2f_TLBv1QjrYWu2Lx55YVBiZ512vy0MS23u3tZWmNw&s=10">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://vanidad.es/wp-content/uploads/2026/07/VANIDAD_H2O_SIRENAS.jpg">
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://thumbs.dreamstime.com/b/jaguar-panthera-onca-madre-cub-170501651.jpg">
+        </div>
+
+    </div>
+</section>
+
+    </section>
+
+    <!-- VIDEO -->
+   
+<section>
+    <h2>✧ Magical Video ✧</h2>
+
+    <p>
+        Explore the magical universe of this fantastic creature.
+    </p>
+
+    <blockquote
+        class="tiktok-embed"
+        cite="https://www.tiktok.com/@parquesnacionalesarg/video/7433080453395025158"
+        data-video-id="7433080453395025158"
+        style="max-width: 325px; min-width: 250px; margin: auto;">
+        <section></section>
+    </blockquote>
+
+    <script async src="https://www.tiktok.com/embed.js"></script>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>✧ CACTELIUS MURFINI ✧</h3>
+
+        <p>A creature beyond imagination.</p>
+
+        <p class="copyright">
+            © 2026 | Magical Creatures Project
+        </p>
+
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
+```
